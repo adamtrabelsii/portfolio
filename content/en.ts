@@ -77,7 +77,7 @@ export const en: Dictionary = {
         ],
         coverAlt: "Armonix Group home page: renovation, cleaning, security and events in Barcelona",
         mobileAlt: "Armonix Group home page on a phone",
-        galleryAlts: ["Armonix Group services section", "Armonix Group projects section"],
+        galleryAlts: ["Armonix Group services overview", "Armonix Group cleaning services cards"],
       },
       ardor: {
         kind: "Premium template",

@@ -11,7 +11,7 @@ export const projects: ProjectBase[] = [
     stack: ["Next.js", "TypeScript", "Supabase", "Resend", "Vercel"],
     cover: img("armonix", "desktop-0"),
     mobile: img("armonix", "mobile"),
-    gallery: [img("armonix", "desktop-1"), img("armonix", "desktop-7")],
+    gallery: [img("armonix", "desktop-1"), img("armonix", "desktop-3")],
   },
   {
     slug: "ardor",
