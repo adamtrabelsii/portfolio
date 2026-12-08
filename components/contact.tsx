@@ -28,7 +28,7 @@ export function Contact({ dict }: { dict: Dictionary }) {
           >
             <WhatsApp className="size-5" />
             {c.whatsapp}
-            <span className="hidden font-normal opacity-80 sm:inline">· {PERSON.whatsappDisplay}</span>
+            <span className="hidden font-normal sm:inline">· {PERSON.whatsappDisplay}</span>
           </ButtonLink>
 
           <ul className="mt-12 flex flex-col gap-3 text-base">

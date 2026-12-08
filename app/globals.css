@@ -9,7 +9,7 @@
   --color-line: #e3e1da;
   --color-accent: #2b3ae0; /* cobalt, 7.5:1 on paper */
   --color-accent-ink: #ffffff;
-  --color-whatsapp: #128c4a; /* darker than brand green so white text passes AA */
+  --color-whatsapp: #0e7a3f; /* darker than brand green so white text passes AA (5.3:1) */
 
   --font-sans: var(--font-inter-tight), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
