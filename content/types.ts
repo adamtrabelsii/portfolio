@@ -53,9 +53,10 @@ export type Dictionary = {
     skip: string;
     menu: string;
     close: string;
+    mainLabel: string; // aria-label of the main nav
+    mobileLabel: string; // aria-label of the mobile nav
     switchLabel: string; // visible label of the language switch
     switchName: string; // full name of the other language
-    switchHref: string;
     switchLang: Locale;
   };
   hero: {

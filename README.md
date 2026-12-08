@@ -14,10 +14,10 @@ npm run build   # production build
 ```
 
 ## Where things live
-- `content/en.ts` (and `content/es.ts`, stage 3): all page copy, typed by `content/types.ts`
+- `content/en.ts`, `content/es.ts`: all page copy, typed by `content/types.ts`
 - `content/projects.ts`: project facts shared across languages (links, stack, images)
 - `lib/site.ts`: site URL, contact details, CV paths. Change `SITE_URL` when a custom domain is added.
-- `app/(en)/`: English routes at `/`; Spanish will live in `app/(es)/es/`
+- `app/(en)/`: English routes at `/`; `app/(es)/es/`: Spanish routes at `/es` (separate root layouts so `<html lang>` is right)
 - `public/images/work/`: compressed WebP screenshots; `public/cv/`: CV PDFs
 
 ## Environment variables (Vercel)

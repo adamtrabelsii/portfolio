@@ -15,9 +15,10 @@ export const en: Dictionary = {
     skip: "Skip to content",
     menu: "Menu",
     close: "Close",
+    mainLabel: "Main",
+    mobileLabel: "Mobile menu",
     switchLabel: "ES",
     switchName: "Español",
-    switchHref: "/es",
     switchLang: "es",
   },
   hero: {

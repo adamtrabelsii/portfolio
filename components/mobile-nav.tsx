@@ -7,10 +7,12 @@ export function MobileNav({
   links,
   menuLabel,
   closeLabel,
+  navLabel,
 }: {
   links: { href: string; label: string }[];
   menuLabel: string;
   closeLabel: string;
+  navLabel: string;
 }) {
   const ref = useRef<HTMLDetailsElement>(null);
 
@@ -21,7 +23,7 @@ export function MobileNav({
         <span className="hidden group-open:inline">{closeLabel}</span>
       </summary>
       <nav
-        aria-label="Mobile"
+        aria-label={navLabel}
         className="absolute inset-x-0 top-16 border-b border-ink/10 bg-paper px-5 pb-8 pt-4 shadow-[0_24px_48px_-24px_rgb(0_0_0/0.25)]"
       >
         <ul className="flex flex-col">

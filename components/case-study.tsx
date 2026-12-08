@@ -31,7 +31,7 @@ export function CaseStudy({ project, locale }: { project: ProjectBase; locale: L
       {/* Header */}
       <header className="container-x pb-12 pt-10 md:pb-16 md:pt-16">
         <Link
-          href={`${base}/#work`}
+          href={`${base || "/"}#work`}
           className="inline-flex items-center gap-2 text-sm text-ink-2 transition-colors hover:text-ink"
         >
           <ArrowLeft className="size-4" />

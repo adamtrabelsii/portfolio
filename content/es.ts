@@ -1,0 +1,235 @@
+import type { Dictionary } from "./types";
+
+export const es: Dictionary = {
+  meta: {
+    title: "Adam Trabelsi | Desarrollador web y diseñador UI/UX en Madrid",
+    description:
+      "Diseño y desarrollo webs y aplicaciones web rápidas y modernas para empresas. Desarrollador Next.js y diseñador UI/UX en Madrid. Freelance desde julio de 2024.",
+  },
+  nav: {
+    work: "Proyectos",
+    services: "Servicios",
+    about: "Sobre mí",
+    experience: "Experiencia",
+    contact: "Contacto",
+    skip: "Saltar al contenido",
+    menu: "Menú",
+    close: "Cerrar",
+    mainLabel: "Principal",
+    mobileLabel: "Menú móvil",
+    switchLabel: "EN",
+    switchName: "English",
+    switchLang: "en",
+  },
+  hero: {
+    eyebrow: "Adam Trabelsi · Desarrollador web y diseñador UI/UX · Madrid",
+    title: ["Diseño y desarrollo webs y apps ", "rápidas y modernas", " para empresas."],
+    lead: "Del primer boceto al producto publicado: diseño de interfaz, desarrollo con Next.js y los pequeños detalles que convierten visitas en clientes.",
+    ctaWork: "Ver proyectos",
+    ctaWhatsApp: "Escríbeme por WhatsApp",
+    ctaCv: "Descargar CV",
+    whatsappMessage: "Hola Adam, he visto tu portfolio y me gustaría hablar sobre un proyecto.",
+    photoAlt: "Retrato de Adam Trabelsi",
+    facts: [
+      { label: "Freelance", value: "desde julio de 2024" },
+      { label: "Ubicación", value: "Madrid, España" },
+      { label: "Idiomas de trabajo", value: "Español, inglés, francés, árabe" },
+    ],
+  },
+  work: {
+    eyebrow: "Proyectos seleccionados",
+    title: "Webs para clientes, plantillas y productos propios.",
+    lead: "Proyectos reales y publicados. Cada uno enlaza a un breve caso de estudio.",
+    viewCase: "Ver caso de estudio",
+    visitSite: "Visitar web",
+    moreTitle: "Más plantillas",
+    small: [
+      {
+        name: "The Old Quarter",
+        kind: "Plantilla para barberías",
+        summary: "Plantilla web para barberías. Con copias vendidas.",
+        image: "/images/work/old-quarter/desktop-0.webp",
+        imageAlt: "Página de inicio de la plantilla de barbería The Old Quarter",
+      },
+      {
+        name: "Lumen Eye Care",
+        kind: "Plantilla para ópticas",
+        summary: "Plantilla web para ópticas. Con copias vendidas.",
+        image: "/images/work/lumen/desktop-0.webp",
+        imageAlt: "Página de inicio de la plantilla de óptica Lumen Eye Care",
+      },
+    ],
+    projects: {
+      armonix: {
+        kind: "Proyecto para cliente",
+        summary:
+          "Web de una empresa multiservicio de Barcelona, con una landing page por servicio y un portal de administración para gestionar las solicitudes de presupuesto.",
+        problem:
+          "Una empresa de Barcelona con muchos servicios distintos necesitaba una sola web que presentara cada servicio con claridad, recogiera solicitudes de presupuesto y diera al equipo un lugar sencillo para hacer seguimiento de cada contacto.",
+        role: "Diseño y desarrollo full-stack: web, portal de administración, emails y despliegue.",
+        features: [
+          "Landing page para cada servicio",
+          "Portal de administración: solicitudes de presupuesto, estado de cada contacto y agenda de visitas",
+          "Contacto por WhatsApp con un clic desde cada solicitud",
+          "Exportación de contactos a Excel",
+          "Emails transaccionales con Resend",
+          "Versión completa en francés (i18n)",
+          "Despliegue automático de GitHub a Vercel",
+        ],
+        coverAlt: "Página de inicio de Armonix Group: reformas, limpieza, seguridad y eventos en Barcelona",
+        mobileAlt: "Página de inicio de Armonix Group en un móvil",
+        galleryAlts: ["Resumen de servicios de Armonix Group", "Tarjetas de servicios de limpieza de Armonix Group"],
+      },
+      ardor: {
+        kind: "Plantilla premium",
+        summary:
+          "Plantilla premium para restaurantes con un diseño editorial oscuro: platos, bebidas y reservas. A la venta en Gumroad.",
+        problem:
+          "Los restaurantes quieren una web tan cuidada como su cocina, sin pagar un desarrollo a medida.",
+        role: "Diseño, desarrollo y un vídeo promocional cinematográfico para el lanzamiento.",
+        features: [
+          "Diseño editorial oscuro",
+          "Secciones de platos, bebidas y carta completa",
+          "Reservas",
+          "A la venta en Gumroad (39 €)",
+          "Vídeo promocional cinematográfico producido por mí",
+        ],
+        coverAlt: "Cabecera de la plantilla de restaurante ARDOR con un gran logotipo en serif",
+        mobileAlt: "Plantilla de restaurante ARDOR en un móvil",
+        galleryAlts: ["Sección de historia y cifras de ARDOR", "Sección de carta de ARDOR"],
+      },
+      wissup: {
+        kind: "Agencia cofundada",
+        summary:
+          "Agencia de webs, apps y vídeos promocionales para pequeños negocios, cofundada con dos socios. Diseñé y desarrollé su web.",
+        problem:
+          "Una agencia nueva para pequeños negocios necesitaba una web que mostrara su trabajo y facilitara empezar una conversación, en inglés y en francés.",
+        role: "Cofundador. Diseño y desarrollo de la web de la agencia.",
+        features: [
+          "Versiones en inglés y en francés",
+          "Animaciones al hacer scroll con Framer Motion",
+          "Portfolio de trabajos para clientes",
+          "Contacto por WhatsApp",
+        ],
+        coverAlt: "Página de inicio de Wissup: We shoot it. We build it.",
+        mobileAlt: "Página de inicio de Wissup en un móvil",
+        galleryAlts: [
+          "Sección de Wissup sobre los negocios con los que trabaja",
+          "Sección de clientes de Wissup",
+          "Servicios de Wissup: vídeo y web",
+        ],
+      },
+      "the-good-stove": {
+        kind: "Producto propio",
+        summary: "Mi tienda de recetarios digitales, con ebooks en PDF y packs.",
+        problem: "Quería mi propia tienda online para vender recetarios digitales directamente, sueltos o en packs.",
+        role: "Fundador. Producto, diseño y desarrollo.",
+        features: [
+          "Tienda de ebooks en PDF y packs",
+          "Vista previa de los libros antes de comprar",
+          "Pago con Stripe",
+        ],
+        coverAlt: "Página de inicio de la tienda The Good Stove con portadas de recetarios",
+        mobileAlt: "La tienda The Good Stove en un móvil",
+        galleryAlts: ["Páginas de muestra de un libro de The Good Stove", "Packs y precios de The Good Stove"],
+      },
+    },
+  },
+  services: {
+    eyebrow: "Servicios",
+    title: "En qué puedo ayudarte.",
+    items: [
+      {
+        title: "Desarrollo web",
+        text: "Aplicaciones y webs con Next.js y TypeScript, rápidas desde el principio y fáciles de mantener.",
+        points: ["Aplicaciones con Next.js", "Portales de administración y paneles", "Webs multiidioma", "Emails transaccionales"],
+      },
+      {
+        title: "Diseño UI/UX",
+        text: "Interfaces diseñadas desde cero y desarrolladas tal y como se diseñaron, con la misma persona en ambos lados.",
+        points: ["Estructura del sitio", "Diseño visual", "Animación e interacción", "Diseño responsive"],
+      },
+      {
+        title: "Webs para pequeños negocios",
+        text: "Webs para negocios locales que traen clientes, no solo visitas.",
+        points: ["Landing pages", "Reservas", "Captación de clientes por WhatsApp"],
+      },
+    ],
+  },
+  about: {
+    eyebrow: "Sobre mí",
+    title: "Diseñador y desarrollador, en una sola persona.",
+    paragraphs: [
+      "Soy Adam, desarrollador full-stack y diseñador UI/UX en Madrid. Diseño la interfaz y escribo el código, así que lo que apruebas es lo que se publica.",
+      "Estudié Informática y Multimedia en el ISAMM de Túnez. Desde julio de 2024 trabajo como freelance: webs para clientes, plantillas web que vendo online, una agencia que cofundé y mis propios productos.",
+      "Fuera de la pantalla, toco la guitarra.",
+    ],
+    stackTitle: "Tecnologías",
+    stack: ["Next.js", "React", "TypeScript", "Node.js", "Supabase", "Framer Motion", "Resend", "Vercel"],
+    languagesTitle: "Idiomas",
+    languages: [
+      { name: "Árabe" },
+      { name: "Francés" },
+      { name: "Inglés" },
+      { name: "Español", level: "C1" },
+    ],
+    educationTitle: "Formación",
+    education: [
+      { period: "2020 – 2023", title: "Licence en Informática y Multimedia", org: "ISAMM, Túnez" },
+      { period: "2024 – 2025", title: "Español, C1", org: "AIL Madrid" },
+    ],
+  },
+  experience: {
+    eyebrow: "Experiencia",
+    title: "Dónde he trabajado.",
+    items: [
+      {
+        period: "2026",
+        title: "Fundador",
+        org: "Negocios online",
+        text: "Creo y gestiono mis propios productos, entre ellos The Good Stove.",
+      },
+      {
+        period: "jul 2024 – hoy",
+        title: "Desarrollador web y diseñador UI/UX freelance",
+        text: "Webs y aplicaciones web para clientes, además de plantillas premium que vendo online.",
+      },
+      { period: "feb – jun 2023", title: "Prácticas", org: "SeekMake" },
+      { period: "jun – ago 2022", title: "Prácticas", org: "Vacancia Travels" },
+    ],
+  },
+  contact: {
+    eyebrow: "Contacto",
+    title: "Hagamos tu próxima web.",
+    lead: "Cuéntame tu proyecto. WhatsApp es la forma más rápida de contactarme, o envíame un mensaje aquí abajo.",
+    whatsapp: "Escríbeme por WhatsApp",
+    whatsappMessage: "Hola Adam, me gustaría hablar sobre un proyecto.",
+    form: {
+      name: "Nombre",
+      email: "Email",
+      message: "Tu proyecto",
+      submit: "Enviar mensaje",
+      sending: "Enviando…",
+      success: "Gracias, tu mensaje está en camino. Te responderé por email.",
+      error: "Algo ha fallado. Prueba por WhatsApp o por email.",
+      invalid: "Escribe tu nombre, un email válido y un mensaje.",
+      honeypot: "Deja este campo vacío",
+    },
+  },
+  footer: {
+    rights: "Adam Trabelsi",
+    cvEn: "CV (inglés)",
+    cvEs: "CV (español)",
+    backToTop: "Volver arriba",
+  },
+  caseStudy: {
+    back: "Todos los proyectos",
+    problem: "El reto",
+    role: "Mi papel",
+    stack: "Tecnologías",
+    features: "Funciones clave",
+    screens: "Pantallas",
+    live: "Ver web publicada",
+    next: "Siguiente proyecto",
+  },
+};

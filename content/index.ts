@@ -1,8 +1,10 @@
 import type { Dictionary, Locale } from "./types";
 import { en } from "./en";
+import { es } from "./es";
 
-// Spanish lands in stage 3; until then /es is not routed.
-const dictionaries: Record<"en", Dictionary> & Partial<Record<Locale, Dictionary>> = { en };
+export const locales = ["en", "es"] as const satisfies readonly Locale[];
+
+const dictionaries: Partial<Record<Locale, Dictionary>> & Record<"en", Dictionary> = { en, es };
 
 export function getDictionary(locale: Locale): Dictionary {
   return dictionaries[locale] ?? dictionaries.en;

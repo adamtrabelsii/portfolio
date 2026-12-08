@@ -1,18 +1,19 @@
 import Link from "next/link";
 import type { Dictionary, Locale } from "@/content";
 import { hasLocale, localePrefix } from "@/content";
+import { LanguageSwitch } from "./language-switch";
 import { MobileNav } from "./mobile-nav";
 
 export function SiteHeader({ dict, locale }: { dict: Dictionary; locale: Locale }) {
   const base = localePrefix(locale);
   const home = base || "/";
   const links = [
-    { href: `${base}/#work`, label: dict.nav.work },
-    { href: `${base}/#services`, label: dict.nav.services },
-    { href: `${base}/#about`, label: dict.nav.about },
-    { href: `${base}/#experience`, label: dict.nav.experience },
+    { href: `${base || "/"}#work`, label: dict.nav.work },
+    { href: `${base || "/"}#services`, label: dict.nav.services },
+    { href: `${base || "/"}#about`, label: dict.nav.about },
+    { href: `${base || "/"}#experience`, label: dict.nav.experience },
   ];
-  const contactHref = `${base}/#contact`;
+  const contactHref = `${base || "/"}#contact`;
 
   return (
     <header className="sticky top-0 z-50 border-b border-ink/[0.06] bg-paper/80 backdrop-blur-md supports-[backdrop-filter]:bg-paper/70">
@@ -27,7 +28,7 @@ export function SiteHeader({ dict, locale }: { dict: Dictionary; locale: Locale 
           Adam Trabelsi
         </Link>
 
-        <nav aria-label="Main" className="hidden md:block">
+        <nav aria-label={dict.nav.mainLabel} className="hidden md:block">
           <ul className="flex items-center gap-8 text-sm text-ink-2">
             {links.map((l) => (
               <li key={l.href}>
@@ -41,15 +42,12 @@ export function SiteHeader({ dict, locale }: { dict: Dictionary; locale: Locale 
 
         <div className="flex items-center gap-2">
           {hasLocale(dict.nav.switchLang) ? (
-          <a
-            href={dict.nav.switchHref}
-            hrefLang={dict.nav.switchLang}
-            lang={dict.nav.switchLang}
-            className="inline-flex h-10 min-w-10 items-center justify-center rounded-full border border-ink/10 px-3 text-xs font-semibold tracking-wider text-ink transition-colors hover:border-ink"
-          >
-            {dict.nav.switchLabel}
-            <span className="sr-only"> ({dict.nav.switchName})</span>
-          </a>
+            <LanguageSwitch
+              locale={locale}
+              label={dict.nav.switchLabel}
+              name={dict.nav.switchName}
+              targetLang={dict.nav.switchLang}
+            />
           ) : null}
           <a
             href={contactHref}
@@ -60,6 +58,7 @@ export function SiteHeader({ dict, locale }: { dict: Dictionary; locale: Locale 
           <MobileNav
             links={[...links, { href: contactHref, label: dict.nav.contact }]}
             menuLabel={dict.nav.menu}
+            navLabel={dict.nav.mobileLabel}
             closeLabel={dict.nav.close}
           />
         </div>
