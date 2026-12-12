@@ -92,7 +92,7 @@ All items from the 8 Dec 2026 audit are fixed except the CVs (see below).
 ## Open items (to do)
 
 - [ ] **New CVs:** Adam will provide new PDFs. Replace `public/cv/adam-trabelsi-cv-en.pdf` and `public/cv/adam-trabelsi-cv-es.pdf` (keep the file names, or update `CV` in `lib/site.ts`).
-- [ ] **ARDOR stack:** `content/projects.ts` has `stack: ["Vercel", "[TO CONFIRM]"]`, visible on the site. Ask Adam.
+- [x] **ARDOR stack:** set from the ARDOR repo's package.json (React, Vite, Tailwind CSS, Framer Motion) plus Vercel hosting.
 - [ ] **Review copy written from facts, not dictated by Adam:** the "problem" and "role" text of each case study, the hero lead sentence, the about paragraphs, and the whole Spanish copy (`content/es.ts`). Adam should confirm or rewrite.
 - [ ] **Confirm:** The Good Stove lists "Stripe" (seen on the live site's checkout). "Founder (2026)" says "including The Good Stove". Stack list in About (Next.js, React, TypeScript, Node.js, Supabase, Framer Motion, Resend, Vercel): add Tailwind or Figma? Languages: only Spanish has a level (C1); levels for Arabic/French/English unknown. LinkedIn URL assumed `linkedin.com/in/adamtrabelsii`.
 - [ ] **Contact form:** works only if `RESEND_API_KEY` is set in Vercel (Production and Preview). Without a verified domain in Resend it sends from `onboarding@resend.dev` to Adam's own address (allowed). Optional env vars: `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL`. Send a test message after deploying.
