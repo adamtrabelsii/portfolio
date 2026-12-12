@@ -93,6 +93,7 @@ All items from the 8 Dec 2026 audit are fixed except the CVs (see below).
 
 - [x] **Internships and proof (12 Dec):** SeekMake and Vacancia Travels now have one line each, from Adam. The Good Stove says 9 ebooks; Armonix says three languages. ARDOR sales are deliberately not mentioned (Adam's call).
 - [ ] **Contact form broken in production (tested 12 Dec):** the live form returns an error. Most likely `RESEND_API_KEY` is missing in Vercel. Adam will set it up.
+- [x] **Travelio (12 Dec):** replaced The Old Quarter in "More templates" (Adam's call; Old Quarter images removed).
 - [ ] **Phone check:** Adam to test the live site on his phone.
 
 - [x] **New CVs (12 Dec):** new EN and ES developer CVs (navy/gold design) replace the old PDFs in `public/cv/`, same file names.
