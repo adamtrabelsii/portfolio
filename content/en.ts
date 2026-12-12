@@ -45,11 +45,11 @@ export const en: Dictionary = {
     moreTitle: "More templates",
     small: [
       {
-        name: "The Old Quarter",
-        kind: "Barbershop template",
-        summary: "Website template for barbershops. Sold copies.",
-        image: "/images/work/old-quarter/desktop-0.webp",
-        imageAlt: "Home page of The Old Quarter barbershop template",
+        name: "Travelio",
+        kind: "Travel agency template",
+        summary: "Website template for travel agencies. Sold copies.",
+        image: "/images/work/travelio/desktop-0.webp",
+        imageAlt: "Home page of the Travelio travel agency template",
       },
       {
         name: "Lumen Eye Care",

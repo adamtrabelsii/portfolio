@@ -45,11 +45,11 @@ export const es: Dictionary = {
     moreTitle: "Más plantillas",
     small: [
       {
-        name: "The Old Quarter",
-        kind: "Plantilla para barberías",
-        summary: "Plantilla web para barberías. Con copias vendidas.",
-        image: "/images/work/old-quarter/desktop-0.webp",
-        imageAlt: "Página de inicio de la plantilla de barbería The Old Quarter",
+        name: "Travelio",
+        kind: "Plantilla para agencias de viajes",
+        summary: "Plantilla web para agencias de viajes. Con copias vendidas.",
+        image: "/images/work/travelio/desktop-0.webp",
+        imageAlt: "Página de inicio de la plantilla de agencias de viajes Travelio",
       },
       {
         name: "Lumen Eye Care",
