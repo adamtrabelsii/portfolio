@@ -73,7 +73,7 @@ export const en: Dictionary = {
           "One-click WhatsApp contact from each lead",
           "Excel export of leads",
           "Transactional email with Resend",
-          "Full French version (i18n)",
+          "Site in three languages, including French (i18n)",
           "GitHub to Vercel auto-deploy",
         ],
         coverAlt: "Armonix Group home page: renovation, cleaning, security and events in Barcelona",
@@ -121,11 +121,11 @@ export const en: Dictionary = {
       },
       "the-good-stove": {
         kind: "Own product",
-        summary: "My digital cookbook store, selling PDF ebooks and bundles.",
+        summary: "My digital cookbook store: 9 PDF ebooks, sold singly and in bundles.",
         problem: "I wanted my own online store to sell digital cookbooks directly, as single ebooks and bundles.",
         role: "Founder. Product, design and development.",
         features: [
-          "Store for PDF ebooks and bundles",
+          "Store with 9 PDF ebooks and bundles",
           "Book previews before buying",
           "Checkout with Stripe",
         ],
@@ -194,8 +194,18 @@ export const en: Dictionary = {
         title: "Freelance web developer & UI/UX designer",
         text: "Websites and web apps for clients, plus premium templates sold online.",
       },
-      { period: "Feb – Jun 2023", title: "Internship", org: "SeekMake" },
-      { period: "Jun – Aug 2022", title: "Internship", org: "Vacancia Travels" },
+      {
+        period: "Feb – Jun 2023",
+        title: "Internship",
+        org: "SeekMake",
+        text: "Built a live chat platform for 3D manufacturers and designers, working with another designer. Angular, TypeScript and Firebase.",
+      },
+      {
+        period: "Jun – Aug 2022",
+        title: "Internship",
+        org: "Vacancia Travels",
+        text: "Helped with APIs and the company website. My first experience of integrating work in a team.",
+      },
     ],
   },
   contact: {

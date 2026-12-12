@@ -18,7 +18,7 @@ export const projects: ProjectBase[] = [
     name: "ARDOR",
     url: "https://ardor-restaurant-template-premium.vercel.app",
     urlLabel: "ardor-restaurant-template-premium.vercel.app",
-    stack: ["Vercel", "[TO CONFIRM]"],
+    stack: ["React", "Vite", "Tailwind CSS", "Framer Motion", "Vercel"],
     cover: img("ardor", "desktop-0"),
     mobile: img("ardor", "mobile"),
     gallery: [img("ardor", "desktop-3"), img("ardor", "desktop-6")],
