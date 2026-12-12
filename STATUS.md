@@ -1,6 +1,6 @@
 # Portfolio rebuild: status and handoff
 
-Last updated: 8 Dec 2026. Live: https://adamtrabelsi.vercel.app (deployed from `main`).
+Last updated: 12 Dec 2026. Live: https://adamtrabelsi.vercel.app (deployed from `main`).
 
 Owner: Adam Trabelsi, full-stack developer and UI/UX designer, Madrid. Talk to him in English, concise and direct.
 
@@ -90,6 +90,10 @@ vercel.json                  pins framework to nextjs (the Vercel project preset
 All items from the 8 Dec 2026 audit are fixed except the CVs (see below).
 
 ## Open items (to do)
+
+- [x] **Internships and proof (12 Dec):** SeekMake and Vacancia Travels now have one line each, from Adam. The Good Stove says 9 ebooks; Armonix says three languages. ARDOR sales are deliberately not mentioned (Adam's call).
+- [ ] **Contact form broken in production (tested 12 Dec):** the live form returns an error. Most likely `RESEND_API_KEY` is missing in Vercel. Adam will set it up.
+- [ ] **Phone check:** Adam to test the live site on his phone.
 
 - [ ] **New CVs:** Adam will provide new PDFs. Replace `public/cv/adam-trabelsi-cv-en.pdf` and `public/cv/adam-trabelsi-cv-es.pdf` (keep the file names, or update `CV` in `lib/site.ts`).
 - [x] **ARDOR stack:** set from the ARDOR repo's package.json (React, Vite, Tailwind CSS, Framer Motion) plus Vercel hosting.

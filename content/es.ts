@@ -73,7 +73,7 @@ export const es: Dictionary = {
           "Contacto por WhatsApp con un clic desde cada solicitud",
           "Exportación de contactos a Excel",
           "Emails transaccionales con Resend",
-          "Versión completa en francés (i18n)",
+          "Web en tres idiomas, incluido el francés (i18n)",
           "Despliegue automático de GitHub a Vercel",
         ],
         coverAlt: "Página de inicio de Armonix Group: reformas, limpieza, seguridad y eventos en Barcelona",
@@ -121,11 +121,11 @@ export const es: Dictionary = {
       },
       "the-good-stove": {
         kind: "Producto propio",
-        summary: "Mi tienda de recetarios digitales, con ebooks en PDF y packs.",
+        summary: "Mi tienda de recetarios digitales: 9 ebooks en PDF, sueltos y en packs.",
         problem: "Quería mi propia tienda online para vender recetarios digitales directamente, sueltos o en packs.",
         role: "Fundador. Producto, diseño y desarrollo.",
         features: [
-          "Tienda de ebooks en PDF y packs",
+          "Tienda con 9 ebooks en PDF y packs",
           "Vista previa de los libros antes de comprar",
           "Pago con Stripe",
         ],
@@ -194,8 +194,18 @@ export const es: Dictionary = {
         title: "Desarrollador web y diseñador UI/UX freelance",
         text: "Webs y aplicaciones web para clientes, además de plantillas premium que vendo online.",
       },
-      { period: "feb – jun 2023", title: "Prácticas", org: "SeekMake" },
-      { period: "jun – ago 2022", title: "Prácticas", org: "Vacancia Travels" },
+      {
+        period: "feb – jun 2023",
+        title: "Prácticas",
+        org: "SeekMake",
+        text: "Desarrollé una plataforma de chat en directo para fabricantes y diseñadores 3D, junto a otro diseñador. Angular, TypeScript y Firebase.",
+      },
+      {
+        period: "jun – ago 2022",
+        title: "Prácticas",
+        org: "Vacancia Travels",
+        text: "Colaboré en APIs y en la web de la empresa. Mi primera experiencia integrando trabajo en equipo.",
+      },
     ],
   },
   contact: {
